@@ -1,0 +1,1 @@
+Official Mods are located in the [Official Mods Repo](https://github.com/codeWonderland/pyramid-mods). Contribution guidelines coming soon.
